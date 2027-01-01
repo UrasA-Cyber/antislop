@@ -1,0 +1,187 @@
+{
+  "mode": "scan",
+  "target": "C:\\Users\\g4za\\Desktop\\AntiSlop\\antislop\\examples\\slop",
+  "inspected": 3,
+  "findings": [
+    {
+      "rule": "jsx/utility-effects",
+      "severity": "warn",
+      "file": "Card.tsx",
+      "line": 4,
+      "column": 7,
+      "message": "Decorative utility cluster: rounded-3xl, bg-gradient-to-r, shadow-2xl, backdrop-blur-xl, animate-pulse",
+      "suggestion": "Review whether each effect supports the component's purpose."
+    },
+    {
+      "rule": "color/neon",
+      "severity": "warn",
+      "file": "Card.tsx",
+      "line": 5,
+      "column": 16,
+      "message": "Bright saturated color in box-shadow: rgb(255,0,255)",
+      "suggestion": "Check whether this accent is deliberate; consider a less saturated token.",
+      "fixable": false
+    },
+    {
+      "rule": "effect/glow",
+      "severity": "warn",
+      "file": "Card.tsx",
+      "line": 5,
+      "column": 16,
+      "message": "Large unoffset shadow: 0 0 32px #ff00ff",
+      "suggestion": "Check if a simpler elevation shadow is clearer.",
+      "fixable": false
+    },
+    {
+      "rule": "effect/gradient",
+      "severity": "warn",
+      "file": "style.css",
+      "message": "4 distinct/total gradient functions in this file.",
+      "suggestion": "Review whether gradients compete for attention."
+    },
+    {
+      "rule": "layout/fixed-width",
+      "severity": "info",
+      "file": "style.css",
+      "line": 11,
+      "column": 3,
+      "selector": "main",
+      "message": "Large fixed width: 1000px",
+      "suggestion": "Check small viewports and add responsive constraints if needed."
+    },
+    {
+      "rule": "shape/radius",
+      "severity": "info",
+      "file": "style.css",
+      "line": 14,
+      "column": 3,
+      "message": "Large radius: 32px",
+      "suggestion": "Use a consistent corner-radius scale; keep intentionally rounded components."
+    },
+    {
+      "rule": "color/neon",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 15,
+      "column": 3,
+      "message": "Bright saturated colors in background: rgb(255,0,255), rgb(0,255,255), rgb(51,255,0), rgb(68,0,255)",
+      "suggestion": "Check whether this accent is deliberate; consider a less saturated token."
+    },
+    {
+      "rule": "effect/gradient",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 15,
+      "column": 3,
+      "message": "2 stacked gradients.",
+      "suggestion": "Prefer a single purposeful surface treatment."
+    },
+    {
+      "rule": "color/neon",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 18,
+      "column": 3,
+      "message": "Bright saturated color in box-shadow: rgb(255,0,255)",
+      "suggestion": "Check whether this accent is deliberate; consider a less saturated token."
+    },
+    {
+      "rule": "effect/glow",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 18,
+      "column": 3,
+      "message": "Large unoffset shadow: 0 0 48px #ff00ff",
+      "suggestion": "Check if a simpler elevation shadow is clearer."
+    },
+    {
+      "rule": "color/neon",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 21,
+      "column": 3,
+      "message": "Bright saturated color in color: rgb(255,0,255)",
+      "suggestion": "Check whether this accent is deliberate; consider a less saturated token."
+    },
+    {
+      "rule": "a11y/contrast",
+      "severity": "error",
+      "file": "style.css",
+      "line": 25,
+      "column": 3,
+      "selector": ".low-contrast",
+      "message": "Literal foreground/background contrast 1.26:1 (below both AA thresholds).",
+      "suggestion": "Increase contrast; confirm the actual rendered cascade with audit."
+    },
+    {
+      "rule": "css/duplicate",
+      "severity": "info",
+      "file": "style.css",
+      "line": 28,
+      "column": 3,
+      "message": "Adjacent duplicate: padding: 12px",
+      "suggestion": "Remove the redundant declaration.",
+      "fixable": true
+    },
+    {
+      "rule": "color/neon",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 34,
+      "column": 3,
+      "message": "Bright saturated colors in background: rgb(255,0,255), rgb(0,136,255)",
+      "suggestion": "Check whether this accent is deliberate; consider a less saturated token."
+    },
+    {
+      "rule": "shape/radius",
+      "severity": "info",
+      "file": "style.css",
+      "line": 35,
+      "column": 3,
+      "message": "Large radius: 32px",
+      "suggestion": "Use a consistent corner-radius scale; keep intentionally rounded components."
+    },
+    {
+      "rule": "motion/infinite",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 36,
+      "column": 3,
+      "message": "Infinite animation declared.",
+      "suggestion": "Verify prefers-reduced-motion support and provide a static alternative."
+    },
+    {
+      "rule": "shape/radius",
+      "severity": "info",
+      "file": "style.css",
+      "line": 47,
+      "column": 3,
+      "message": "Large radius: 28px",
+      "suggestion": "Use a consistent corner-radius scale; keep intentionally rounded components."
+    },
+    {
+      "rule": "color/neon",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 48,
+      "column": 3,
+      "message": "Bright saturated color in box-shadow: rgb(0,255,255)",
+      "suggestion": "Check whether this accent is deliberate; consider a less saturated token."
+    },
+    {
+      "rule": "effect/glow",
+      "severity": "warn",
+      "file": "style.css",
+      "line": 48,
+      "column": 3,
+      "message": "Large unoffset shadow: 0 0 28px #00ffff",
+      "suggestion": "Check if a simpler elevation shadow is clearer."
+    }
+  ],
+  "skipped": [],
+  "counts": {
+    "info": 5,
+    "warn": 13,
+    "error": 1
+  }
+}

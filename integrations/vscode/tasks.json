@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AntiSlop: Scan workspace",
+      "type": "process",
+      "command": "node",
+      "args": ["${workspaceFolder}/node_modules/@uras-a-cyber/antislop/dist/cli.js", "scan", "${workspaceFolder}", "--fail-on", "error"],
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "group": "test"
+    },
+    {
+      "label": "AntiSlop: Preview fixes",
+      "type": "process",
+      "command": "node",
+      "args": ["${workspaceFolder}/node_modules/@uras-a-cyber/antislop/dist/cli.js", "fix", "${workspaceFolder}", "--dry-run"],
+      "problemMatcher": []
+    },
+    {
+      "label": "AntiSlop: Open library path",
+      "type": "process",
+      "command": "node",
+      "args": ["${workspaceFolder}/node_modules/@uras-a-cyber/antislop/dist/cli.js", "library"],
+      "problemMatcher": []
+    }
+  ]
+}

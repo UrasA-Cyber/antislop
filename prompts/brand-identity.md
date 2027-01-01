@@ -1,0 +1,3 @@
+# Original brand identity
+
+Create an original brand system for [NAME], whose audience is [AUDIENCE] and personality is [TRAITS]. Develop a legible wordmark and distinct mark concept with monochrome and small-size variants; use supplied assets when present. Do not imitate another brand. Specify primary, secondary, surface, text and semantic colors with contrast checks; two type roles, spacing, radius, icon stroke and photo direction. Give implementation tokens, logo clear-space guidance and examples of correct and incorrect usage. Supply accessible SVG or CSS only when appropriate and confirm that small-size recognition is preserved.

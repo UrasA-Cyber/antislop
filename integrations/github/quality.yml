@@ -1,0 +1,31 @@
+# Copy to .github/workflows/ui-quality.yml in a consumer repository.
+# Replace the action ref with a real published tag or commit SHA after release.
+name: UI quality
+on:
+  pull_request:
+  push:
+permissions:
+  contents: read
+  security-events: write # only needed for SARIF code scanning
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: UrasA-Cyber/antislop@v0.3.0
+        id: antislop
+        with:
+          path: .
+          fail-on: error
+          format: sarif
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.antislop.outputs.report-path != ''
+        with:
+          name: antislop-report
+          path: ${{ steps.antislop.outputs.report-path }}
+          if-no-files-found: warn
+      # Enable only where GitHub code scanning is available.
+      # - uses: github/codeql-action/upload-sarif@v3
+      #   if: always() && steps.antislop.outputs.report-path != ''
+      #   with:
+      #     sarif_file: ${{ steps.antislop.outputs.report-path }}

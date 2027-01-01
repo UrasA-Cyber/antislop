@@ -1,0 +1,464 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AntiSlop configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "ignore": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "color/neon": {
+          "description": "Highly saturated, bright literal colors.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 1
+                }
+              }
+            }
+          ]
+        },
+        "color/palette": {
+          "description": "Too many distinct literal/computed colors.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "effect/gradient": {
+          "description": "Repeated gradients or multiple gradient layers.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "effect/glow": {
+          "description": "Large, unoffset shadow blur.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "shape/radius": {
+          "description": "Large border radii (not pills/circles).",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "motion/infinite": {
+          "description": "Infinite CSS animation without verified motion preference.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "type/families": {
+          "description": "Many font-family declarations.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "layout/spacing": {
+          "description": "Many different literal pixel spacing values.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "a11y/contrast": {
+          "description": "Text contrast below WCAG AA reference thresholds.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "a11y/overflow": {
+          "description": "Horizontal document overflow in a tested viewport.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "css/duplicate": {
+          "description": "Adjacent identical CSS declarations; safely removable.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "jsx/utility-effects": {
+          "description": "Multiple decorative utility classes on one element.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "a11y/axe": {
+          "description": "Rendered accessibility violation identified by axe-core (excluding color contrast).",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "a11y/image-alt": {
+          "description": "Static image element lacks an alt attribute.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "a11y/empty-control": {
+          "description": "Statically empty native button or link lacks an accessible name.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "a11y/focus-outline": {
+          "description": "Explicit focus outline removal with no same-rule replacement signal.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "a11y/positive-tabindex": {
+          "description": "Positive tabindex reorders keyboard navigation.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "type/tiny-text": {
+          "description": "Very small literal or rendered text size; review readability.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "layout/fixed-width": {
+          "description": "Large fixed pixel width without a same-rule responsive max-width.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "effect/blur": {
+          "description": "Large backdrop blur; review performance and readability.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                },
+                "threshold": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "a11y/viewport-zoom": {
+          "description": "Static viewport declaration restricts zoom.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "a11y/document-lang": {
+          "description": "Full HTML document lacks a language attribute.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        },
+        "parser/error": {
+          "description": "Source could not be parsed or read.",
+          "oneOf": [
+            {
+              "enum": ["off", "info", "warn", "error"]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "severity": {
+                  "enum": ["off", "info", "warn", "error"]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

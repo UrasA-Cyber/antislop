@@ -1,0 +1,61 @@
+name: AntiSlop UI check
+description: Run deterministic source checks and export a local report
+inputs:
+  path:
+    description: Directory or file under the caller workspace
+    default: "."
+  fail-on:
+    description: error, warn, info or none
+    default: error
+  format:
+    description: json, sarif, html, markdown or text
+    default: sarif
+  baseline:
+    description: Optional relative JSON report in caller workspace
+    default: ""
+  max-warnings:
+    description: Optional maximum warning count
+    default: ""
+outputs:
+  report-path:
+    description: Generated report path, even when findings fail the check
+    value: ${{ steps.scan.outputs.report-path }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 22
+    - name: Build AntiSlop
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      run: npm ci --no-audit --no-fund && npm run build
+    - name: Scan caller source
+      id: scan
+      shell: bash
+      working-directory: ${{ github.workspace }}
+      env:
+        ANTISLOP_ACTION: ${{ github.action_path }}
+        SCAN_PATH: ${{ inputs.path }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        FORMAT: ${{ inputs.format }}
+        BASELINE: ${{ inputs.baseline }}
+        MAX_WARNINGS: ${{ inputs.max-warnings }}
+      run: |
+        case "$FORMAT" in
+          sarif) suffix=sarif ;;
+          json) suffix=json ;;
+          markdown) suffix=md ;;
+          html) suffix=html ;;
+          text) suffix=txt ;;
+          *) echo "Unknown report format" >&2; exit 2 ;;
+        esac
+        out="$(mktemp -d "$RUNNER_TEMP/antislop.XXXXXX")/report.$suffix"
+        echo "report-path=$out" >> "$GITHUB_OUTPUT"
+        args=(scan "$SCAN_PATH" --fail-on "$FAIL_ON" --format "$FORMAT" --output "$out")
+        if [[ -n "$BASELINE" ]]; then args+=(--baseline "$BASELINE"); fi
+        if [[ -n "$MAX_WARNINGS" ]]; then args+=(--max-warnings "$MAX_WARNINGS"); fi
+        node "$ANTISLOP_ACTION/dist/cli.js" "${args[@]}"
+branding:
+  icon: check-square
+  color: green

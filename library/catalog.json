@@ -1,0 +1,719 @@
+[
+  {
+    "id": "anti-slop-master",
+    "kind": "prompt",
+    "category": "Foundations",
+    "title": "AntiSlop master prompt",
+    "description": "A full brief for an original production-ready interface.",
+    "file": "prompts/anti-slop-master.md"
+  },
+  {
+    "id": "design-brief",
+    "kind": "prompt",
+    "category": "Foundations",
+    "title": "Turn an idea into a design brief",
+    "description": "Clarify purpose before writing UI.",
+    "file": "prompts/design-brief.md"
+  },
+  {
+    "id": "reference-to-original",
+    "kind": "prompt",
+    "category": "Foundations",
+    "title": "Use references without copying",
+    "description": "Translate design references into a distinct identity.",
+    "file": "prompts/reference-to-original.md"
+  },
+  {
+    "id": "brand-identity",
+    "kind": "prompt",
+    "category": "Brand",
+    "title": "Original brand identity",
+    "description": "Create coherent brand assets and design tokens.",
+    "file": "prompts/brand-identity.md"
+  },
+  {
+    "id": "logo-brief",
+    "kind": "prompt",
+    "category": "Brand",
+    "title": "Logo production brief",
+    "description": "Generate a clean logo direction without generic AI marks.",
+    "file": "prompts/logo-brief.md"
+  },
+  {
+    "id": "saas-landing",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "SaaS landing page",
+    "description": "Product-led landing with truthful product evidence.",
+    "file": "prompts/saas-landing.md"
+  },
+  {
+    "id": "corporate-site",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Corporate website",
+    "description": "Credible company presence.",
+    "file": "prompts/corporate-site.md"
+  },
+  {
+    "id": "ecommerce",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "E-commerce storefront",
+    "description": "Editorial product browsing and transparent checkout.",
+    "file": "prompts/ecommerce.md"
+  },
+  {
+    "id": "portfolio",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Portfolio website",
+    "description": "Show evidence instead of generic claims.",
+    "file": "prompts/portfolio.md"
+  },
+  {
+    "id": "dashboard",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Data dashboard",
+    "description": "Useful data density and accessible controls.",
+    "file": "prompts/dashboard.md"
+  },
+  {
+    "id": "community-forum",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Community and forum",
+    "description": "Clear discussions and moderation affordances.",
+    "file": "prompts/community-forum.md"
+  },
+  {
+    "id": "cybersecurity",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Cybersecurity site",
+    "description": "Technical editorial identity without neon clichés.",
+    "file": "prompts/cybersecurity.md"
+  },
+  {
+    "id": "authentication",
+    "kind": "prompt",
+    "category": "Components",
+    "title": "Authentication flows",
+    "description": "Design and wire honest account states.",
+    "file": "prompts/authentication.md"
+  },
+  {
+    "id": "forms",
+    "kind": "prompt",
+    "category": "Components",
+    "title": "Forms and onboarding",
+    "description": "Make data entry understandable.",
+    "file": "prompts/forms.md"
+  },
+  {
+    "id": "navigation",
+    "kind": "prompt",
+    "category": "Components",
+    "title": "Navigation and information architecture",
+    "description": "Make navigation predictable and functional.",
+    "file": "prompts/navigation.md"
+  },
+  {
+    "id": "states",
+    "kind": "prompt",
+    "category": "Components",
+    "title": "Empty, error and loading states",
+    "description": "Make incomplete data useful and truthful.",
+    "file": "prompts/states.md"
+  },
+  {
+    "id": "typography",
+    "kind": "prompt",
+    "category": "Visual system",
+    "title": "Typography refinement",
+    "description": "Build readable hierarchy and rhythm.",
+    "file": "prompts/typography.md"
+  },
+  {
+    "id": "color-system",
+    "kind": "prompt",
+    "category": "Visual system",
+    "title": "Color tokens and contrast",
+    "description": "Create a brand palette with semantic roles.",
+    "file": "prompts/color-system.md"
+  },
+  {
+    "id": "spacing-layout",
+    "kind": "prompt",
+    "category": "Visual system",
+    "title": "Spacing and layout system",
+    "description": "Reduce layout inconsistency.",
+    "file": "prompts/spacing-layout.md"
+  },
+  {
+    "id": "motion",
+    "kind": "prompt",
+    "category": "Visual system",
+    "title": "Purposeful motion",
+    "description": "Improve animation without gratuitous effects.",
+    "file": "prompts/motion.md"
+  },
+  {
+    "id": "imagery",
+    "kind": "prompt",
+    "category": "Assets",
+    "title": "Photography and image sourcing",
+    "description": "Choose useful authentic imagery and record rights.",
+    "file": "prompts/imagery.md"
+  },
+  {
+    "id": "hero-photo",
+    "kind": "prompt",
+    "category": "Assets",
+    "title": "Hero image generation brief",
+    "description": "Generate a usable editorial image with room for content.",
+    "file": "prompts/hero-photo.md"
+  },
+  {
+    "id": "product-photo",
+    "kind": "prompt",
+    "category": "Assets",
+    "title": "Product image generation brief",
+    "description": "Create consistent product visual references.",
+    "file": "prompts/product-photo.md"
+  },
+  {
+    "id": "asset-optimization",
+    "kind": "prompt",
+    "category": "Assets",
+    "title": "Optimize web assets",
+    "description": "Make imagery and typography efficient.",
+    "file": "prompts/asset-optimization.md"
+  },
+  {
+    "id": "responsive",
+    "kind": "prompt",
+    "category": "Quality",
+    "title": "Responsive layout review",
+    "description": "Verify measurable viewport behavior.",
+    "file": "prompts/responsive.md"
+  },
+  {
+    "id": "accessibility",
+    "kind": "prompt",
+    "category": "Quality",
+    "title": "Accessibility audit",
+    "description": "Find and fix common WCAG issues.",
+    "file": "prompts/accessibility.md"
+  },
+  {
+    "id": "anti-slop-review",
+    "kind": "prompt",
+    "category": "Quality",
+    "title": "Review existing AI-generated UI",
+    "description": "Target problems without wholesale redesign.",
+    "file": "prompts/anti-slop-review.md"
+  },
+  {
+    "id": "implementation-qa",
+    "kind": "prompt",
+    "category": "Quality",
+    "title": "Implementation acceptance checklist",
+    "description": "Test the completed website honestly.",
+    "file": "prompts/implementation-qa.md"
+  },
+  {
+    "id": "localization",
+    "kind": "prompt",
+    "category": "Quality",
+    "title": "Localization and long-text review",
+    "description": "Design for real translations.",
+    "file": "prompts/localization.md"
+  },
+  {
+    "id": "design-handoff",
+    "kind": "prompt",
+    "category": "Delivery",
+    "title": "Developer design handoff",
+    "description": "Turn visual decisions into maintainable code.",
+    "file": "prompts/design-handoff.md"
+  },
+  {
+    "id": "visual-principles",
+    "kind": "guide",
+    "category": "Foundations",
+    "title": "Visual principles",
+    "description": "A practical framework for identifying and avoiding generic UI.",
+    "file": "design-guides/visual-principles.md"
+  },
+  {
+    "id": "typography-guide",
+    "kind": "guide",
+    "category": "Visual system",
+    "title": "Typography and hierarchy",
+    "description": "Type scales, pairing, accessibility and font handling.",
+    "file": "design-guides/typography-guide.md"
+  },
+  {
+    "id": "color-guide",
+    "kind": "guide",
+    "category": "Visual system",
+    "title": "Color palettes and contrast",
+    "description": "Semantic color roles and practical example palettes.",
+    "file": "design-guides/color-guide.md"
+  },
+  {
+    "id": "layout-guide",
+    "kind": "guide",
+    "category": "Visual system",
+    "title": "Grid, spacing and responsive composition",
+    "description": "Responsive building blocks and hierarchy.",
+    "file": "design-guides/layout-guide.md"
+  },
+  {
+    "id": "imagery-guide",
+    "kind": "guide",
+    "category": "Assets",
+    "title": "Imagery and visual sourcing",
+    "description": "A workflow for selecting, licensing and using media.",
+    "file": "design-guides/imagery-guide.md"
+  },
+  {
+    "id": "accessibility-guide",
+    "kind": "guide",
+    "category": "Quality",
+    "title": "Accessible interfaces",
+    "description": "A combined visual and interaction checklist.",
+    "file": "design-guides/accessibility-guide.md"
+  },
+  {
+    "id": "style-guide",
+    "kind": "guide",
+    "category": "Foundations",
+    "title": "Choose a design direction",
+    "description": "Six distinct styles with goals and pitfalls.",
+    "file": "design-guides/style-guide.md"
+  },
+  {
+    "id": "ai-workflow",
+    "kind": "guide",
+    "category": "Delivery",
+    "title": "AI-assisted workflow",
+    "description": "A repeatable brief-to-verification process.",
+    "file": "design-guides/ai-workflow.md"
+  },
+  {
+    "id": "antislop-design",
+    "kind": "skill",
+    "category": "Foundations",
+    "title": "Design from a brief",
+    "description": "Guide an AI coding agent through original identity and UI planning.",
+    "file": "skills/antislop-design/SKILL.md"
+  },
+  {
+    "id": "antislop-review",
+    "kind": "skill",
+    "category": "Quality",
+    "title": "Review and repair UI",
+    "description": "Use source and browser findings to improve an existing interface.",
+    "file": "skills/antislop-review/SKILL.md"
+  },
+  {
+    "id": "antislop-assets",
+    "kind": "skill",
+    "category": "Assets",
+    "title": "Source and prepare assets",
+    "description": "Select useful visuals and maintain an honest provenance record.",
+    "file": "skills/antislop-assets/SKILL.md"
+  },
+  {
+    "id": "antislop-responsive",
+    "kind": "skill",
+    "category": "Quality",
+    "title": "Responsive and accessible QA",
+    "description": "Test real browser viewports and interaction states.",
+    "file": "skills/antislop-responsive/SKILL.md"
+  },
+  {
+    "id": "unsplash",
+    "kind": "resource",
+    "category": "Photography",
+    "title": "Unsplash",
+    "description": "Stock photography",
+    "file": "resources/unsplash.md",
+    "url": "https://unsplash.com/",
+    "license": "Unsplash License (custom)",
+    "licenseUrl": "https://unsplash.com/license"
+  },
+  {
+    "id": "pexels",
+    "kind": "resource",
+    "category": "Photography",
+    "title": "Pexels",
+    "description": "Stock photos and video",
+    "file": "resources/pexels.md",
+    "url": "https://www.pexels.com/",
+    "license": "Pexels License (custom)",
+    "licenseUrl": "https://www.pexels.com/license/"
+  },
+  {
+    "id": "lucide",
+    "kind": "resource",
+    "category": "Icons",
+    "title": "Lucide",
+    "description": "Consistent line icons",
+    "file": "resources/lucide.md",
+    "url": "https://lucide.dev/",
+    "license": "ISC / MIT for Feather-derived icons",
+    "licenseUrl": "https://lucide.dev/license"
+  },
+  {
+    "id": "heroicons",
+    "kind": "resource",
+    "category": "Icons",
+    "title": "Heroicons",
+    "description": "Outline and solid interface icons",
+    "file": "resources/heroicons.md",
+    "url": "https://heroicons.com/",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/tailwindlabs/heroicons/blob/master/LICENSE"
+  },
+  {
+    "id": "google-fonts",
+    "kind": "resource",
+    "category": "Fonts",
+    "title": "Google Fonts",
+    "description": "Open-source typeface catalog",
+    "file": "resources/google-fonts.md",
+    "url": "https://fonts.google.com/",
+    "license": "Individual open-source licenses",
+    "licenseUrl": "https://developers.google.com/fonts"
+  },
+  {
+    "id": "fontshare",
+    "kind": "resource",
+    "category": "Fonts",
+    "title": "Fontshare",
+    "description": "Free type family catalog",
+    "file": "resources/fontshare.md",
+    "url": "https://www.fontshare.com/",
+    "license": "SIL OFL or ITF Free Font License",
+    "licenseUrl": "https://fontshare.com/licenses/sil-ofl"
+  },
+  {
+    "id": "undraw",
+    "kind": "resource",
+    "category": "Illustrations",
+    "title": "unDraw",
+    "description": "Editable illustration inspiration",
+    "file": "resources/undraw.md",
+    "url": "https://undraw.co/",
+    "license": "unDraw License (custom)",
+    "licenseUrl": "https://undraw.co/license"
+  },
+  {
+    "id": "reference-swiss",
+    "kind": "reference",
+    "category": "Visual references",
+    "title": "Swiss editorial",
+    "description": "Swiss editorial grid, strong typography and original studio photography.",
+    "file": "references/reference-swiss.md",
+    "image": "references/images/swiss.png",
+    "demo": "references/demos/swiss.html",
+    "license": "MIT"
+  },
+  {
+    "id": "reference-saas",
+    "kind": "reference",
+    "category": "Visual references",
+    "title": "Calm SaaS",
+    "description": "Useful application hierarchy, subdued blue",
+    "file": "references/reference-saas.md",
+    "image": "references/images/saas.png",
+    "demo": "references/demos/saas.html",
+    "license": "MIT"
+  },
+  {
+    "id": "reference-editorial",
+    "kind": "reference",
+    "category": "Visual references",
+    "title": "Magazine editorial",
+    "description": "Serif display type and realistic landscape photography.",
+    "file": "references/reference-editorial.md",
+    "image": "references/images/editorial.png",
+    "demo": "references/demos/editorial.html",
+    "license": "MIT"
+  },
+  {
+    "id": "reference-technical",
+    "kind": "reference",
+    "category": "Visual references",
+    "title": "Technical dark",
+    "description": "Information density and quiet technical styling",
+    "file": "references/reference-technical.md",
+    "image": "references/images/technical.png",
+    "demo": "references/demos/technical.html",
+    "license": "MIT"
+  },
+  {
+    "id": "reference-modular",
+    "kind": "reference",
+    "category": "Visual references",
+    "title": "Modular workspace",
+    "description": "Contextual panels and aligned information",
+    "file": "references/reference-modular.md",
+    "image": "references/images/modular.png",
+    "demo": "references/demos/modular.html",
+    "license": "MIT"
+  },
+  {
+    "id": "reference-retail",
+    "kind": "reference",
+    "category": "Visual references",
+    "title": "Premium retail",
+    "description": "Warm neutral retail layout and realistic ceramic product photography.",
+    "file": "references/reference-retail.md",
+    "image": "references/images/retail.png",
+    "demo": "references/demos/retail.html",
+    "license": "MIT"
+  },
+  {
+    "id": "reference-noisy",
+    "kind": "reference",
+    "category": "Before and after",
+    "title": "Noisy interface (before)",
+    "description": "Deliberately overloaded, testable counterexample",
+    "file": "references/reference-noisy.md",
+    "image": "docs/images/slop.png",
+    "demo": "examples/slop/index.html",
+    "license": "MIT"
+  },
+  {
+    "id": "reference-quiet",
+    "kind": "reference",
+    "category": "Before and after",
+    "title": "Quiet interface (after)",
+    "description": "Consolidated readable responsive layout",
+    "file": "references/reference-quiet.md",
+    "image": "docs/images/clean.png",
+    "demo": "examples/clean/index.html",
+    "license": "MIT"
+  },
+  {
+    "id": "design-tokens",
+    "kind": "prompt",
+    "category": "Visual system",
+    "title": "Design tokens and themes",
+    "description": "Create one maintainable source of truth.",
+    "file": "prompts/design-tokens.md"
+  },
+  {
+    "id": "pricing-page",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Honest pricing page",
+    "description": "Communicate plan differences and limitations.",
+    "file": "prompts/pricing-page.md"
+  },
+  {
+    "id": "documentation-site",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Technical documentation",
+    "description": "Make reference material navigable.",
+    "file": "prompts/documentation-site.md"
+  },
+  {
+    "id": "blog-content",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Editorial blog and news",
+    "description": "Focus on readability and accurate authorship.",
+    "file": "prompts/blog-content.md"
+  },
+  {
+    "id": "booking",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Booking and reservations",
+    "description": "Design an honest scheduling flow.",
+    "file": "prompts/booking.md"
+  },
+  {
+    "id": "education",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Education portal",
+    "description": "Organize learning paths and progress.",
+    "file": "prompts/education.md"
+  },
+  {
+    "id": "restaurant",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Restaurant menu website",
+    "description": "Make menu and visit information usable.",
+    "file": "prompts/restaurant.md"
+  },
+  {
+    "id": "mobile-app-ui",
+    "kind": "prompt",
+    "category": "Pages",
+    "title": "Mobile-first app UI",
+    "description": "Prioritize actual mobile tasks.",
+    "file": "prompts/mobile-app-ui.md"
+  },
+  {
+    "id": "table-design",
+    "kind": "prompt",
+    "category": "Components",
+    "title": "Data tables and filtering",
+    "description": "Create trustworthy tabular interfaces.",
+    "file": "prompts/table-design.md"
+  },
+  {
+    "id": "settings",
+    "kind": "prompt",
+    "category": "Components",
+    "title": "Account settings",
+    "description": "Design predictable preferences and destructive actions.",
+    "file": "prompts/settings.md"
+  },
+  {
+    "id": "search-filters",
+    "kind": "prompt",
+    "category": "Components",
+    "title": "Search and filter UX",
+    "description": "Make results and selected filters clear.",
+    "file": "prompts/search-filters.md"
+  },
+  {
+    "id": "modals",
+    "kind": "prompt",
+    "category": "Components",
+    "title": "Dialogs and overlays",
+    "description": "Make overlays intentional and accessible.",
+    "file": "prompts/modals.md"
+  },
+  {
+    "id": "dark-mode",
+    "kind": "prompt",
+    "category": "Visual system",
+    "title": "Dark-mode accessibility",
+    "description": "Build a coherent dark theme instead of inverting colors.",
+    "file": "prompts/dark-mode.md"
+  },
+  {
+    "id": "microcopy",
+    "kind": "prompt",
+    "category": "Quality",
+    "title": "Product microcopy audit",
+    "description": "Replace filler and misleading copy.",
+    "file": "prompts/microcopy.md"
+  },
+  {
+    "id": "performance",
+    "kind": "prompt",
+    "category": "Quality",
+    "title": "Frontend performance review",
+    "description": "Identify measured performance opportunities.",
+    "file": "prompts/performance.md"
+  },
+  {
+    "id": "design-review-ci",
+    "kind": "prompt",
+    "category": "Delivery",
+    "title": "UI quality gates and CI",
+    "description": "Create a baseline-driven design workflow.",
+    "file": "prompts/design-review-ci.md"
+  },
+  {
+    "id": "accessibility-forms",
+    "kind": "prompt",
+    "category": "Quality",
+    "title": "Accessible form verification",
+    "description": "Test names, descriptions and error handling.",
+    "file": "prompts/accessibility-forms.md"
+  },
+  {
+    "id": "frontend-refactor",
+    "kind": "prompt",
+    "category": "Delivery",
+    "title": "Incremental frontend refactoring",
+    "description": "Improve code without changing contracts.",
+    "file": "prompts/frontend-refactor.md"
+  },
+  {
+    "id": "asset-manifest",
+    "kind": "prompt",
+    "category": "Assets",
+    "title": "Asset provenance manifest",
+    "description": "Keep source and license records usable.",
+    "file": "prompts/asset-manifest.md"
+  },
+  {
+    "id": "design-system-docs",
+    "kind": "prompt",
+    "category": "Delivery",
+    "title": "Component documentation",
+    "description": "Write a useful component reference.",
+    "file": "prompts/design-system-docs.md"
+  },
+  {
+    "id": "baseline-guide",
+    "kind": "guide",
+    "category": "Delivery",
+    "title": "Baseline and CI workflow",
+    "description": "Control regressions without ignoring existing debt.",
+    "file": "design-guides/baseline-guide.md"
+  },
+  {
+    "id": "a11y-testing-guide",
+    "kind": "guide",
+    "category": "Quality",
+    "title": "Automated and manual accessibility testing",
+    "description": "Use axe findings and keyboard review together.",
+    "file": "design-guides/a11y-testing-guide.md"
+  },
+  {
+    "id": "reporting-guide",
+    "kind": "guide",
+    "category": "Delivery",
+    "title": "Reports and review",
+    "description": "Choose JSON, Markdown, SARIF or interactive HTML.",
+    "file": "design-guides/reporting-guide.md"
+  },
+  {
+    "id": "component-guide",
+    "kind": "guide",
+    "category": "Components",
+    "title": "Component state checklist",
+    "description": "Make components robust across real states.",
+    "file": "design-guides/component-guide.md"
+  },
+  {
+    "id": "design-qa-guide",
+    "kind": "guide",
+    "category": "Quality",
+    "title": "Release design QA checklist",
+    "description": "Use a repeatable pre-release checklist.",
+    "file": "design-guides/design-qa-guide.md"
+  },
+  {
+    "id": "antislop-ci",
+    "kind": "skill",
+    "category": "Delivery",
+    "title": "CI and regression review",
+    "description": "Use source baselines and reports for reliable pull requests.",
+    "file": "skills/antislop-ci/SKILL.md"
+  },
+  {
+    "id": "antislop-system",
+    "kind": "skill",
+    "category": "Visual system",
+    "title": "Build a reusable design system",
+    "description": "Create tokens, components and documentation incrementally.",
+    "file": "skills/antislop-system/SKILL.md"
+  }
+]

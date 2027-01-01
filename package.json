@@ -1,0 +1,90 @@
+{
+  "name": "@uras-a-cyber/antislop",
+  "version": "0.3.2",
+  "description": "Local-first UI linter, accessibility audit, design toolkit and offline prompt library.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Uras AKAS",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UrasA-Cyber/antislop.git"
+  },
+  "homepage": "https://github.com/UrasA-Cyber/antislop",
+  "bugs": {
+    "url": "https://github.com/UrasA-Cyber/antislop/issues"
+  },
+  "keywords": [
+    "ui",
+    "linter",
+    "css",
+    "accessibility",
+    "design",
+    "vibe-coding",
+    "mcp",
+    "playwright"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "bin": {
+    "antislop": "dist/cli.js",
+    "antislop-mcp": "dist/mcp.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "antislop.schema.json",
+    "AGENTS.md",
+    "prompts",
+    "design-guides",
+    "skills",
+    "resources",
+    "references",
+    "library",
+    "examples",
+    "integrations",
+    "action.yml"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepack": "npm run library:build",
+    "scan": "node dist/cli.js scan",
+    "audit": "node dist/cli.js audit",
+    "mcp": "node dist/mcp.js",
+    "pretest": "npm run build",
+    "test:unit": "npm run build && vitest run tests/engine.test.ts tests/integration.test.ts tests/catalog.test.ts tests/advanced.test.ts",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "format": "prettier --write src tests scripts examples antislop.schema.json library/catalog.json vitest.config.ts",
+    "format:check": "prettier --check src tests scripts examples antislop.schema.json library/catalog.json vitest.config.ts",
+    "library:build": "npm run build && node scripts/build-library.mjs && node scripts/build-studio.mjs",
+    "references:build": "node scripts/reference-pages.mjs && node scripts/reference-screenshots.mjs"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.28.0",
+    "@babel/types": "^7.28.0",
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "axe-core": "^4.14.1",
+    "commander": "^13.1.0",
+    "parse5": "^7.3.0",
+    "playwright": "^1.51.1",
+    "postcss": "^8.5.6",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "prettier": "^3.10.3",
+    "typescript": "~5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

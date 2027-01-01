@@ -1,0 +1,22 @@
+name: Bug or incorrect finding
+description: Report a reproducible analysis issue
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include a CSS/JSX snippet or public demo URL. Do not include credentials or private source.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual and expected findings
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: AntiSlop version, Node version, OS
+    validations:
+      required: true

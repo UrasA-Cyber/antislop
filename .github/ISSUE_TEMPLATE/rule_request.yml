@@ -1,0 +1,17 @@
+name: Rule proposal
+description: Propose a new measurable UI quality signal
+body:
+  - type: textarea
+    id: signal
+    attributes:
+      label: What can be measured?
+      description: Explain the observable signal, not whether a design is subjectively good.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Positive and negative examples
+      description: Include counterexamples and possible false positives.
+    validations:
+      required: true

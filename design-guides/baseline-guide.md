@@ -1,0 +1,3 @@
+# Baseline and CI workflow
+
+Capture the full current findings with antislop scan . --format json --output antislop-baseline.json --fail-on none. Commit the reviewed baseline only if it does not contain private info. In CI scan with --baseline antislop-baseline.json and a failure level. AntiSlop compares a multiset of stable finding identities (rule, file, severity, selector, viewport and exact message; line excluded). Changes to evidence may appear as new. Review and regenerate baseline intentionally, never silently suppress fresh issues. SARIF supports code scanning; HTML reports support local review.

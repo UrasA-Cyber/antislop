@@ -1,0 +1,3 @@
+# Review existing AI-generated UI
+
+Inspect the existing [PROJECT] rather than rebuilding from scratch. Identify concrete evidence of generic or inconsistent design: repetitive sections, decorative badges, gradients, large radii, shadows, mismatched type, poor contrast, fake content or dead controls. Rank issues by usability and brand impact. Use AntiSlop results as evidence, not a verdict on taste. Propose a minimal repair plan, retain intentional visual elements, and implement only changes that improve the agreed direction. Run build and regression tests; show before/after screenshots if possible.
